@@ -1,0 +1,9 @@
+sd
+
+8dB Gain
+-10dBm -> -2dBm @ 13.2GHz
+2dBm -> 10dBm @ 13.2GHz 
+
+1dB Compression
+10dBm - 17dBm @ 13.2GHz
+

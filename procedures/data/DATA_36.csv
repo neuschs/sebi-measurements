@@ -1,0 +1,11 @@
+#Procedure: <__main__.StaticCollectorCharacteristics>
+#Parameters:
+#	Assignments: E=1,B=2,C=3
+#	IB: 7e-05 A
+#	IB Voltage Compliance: 2 V
+#	VCE Current Compliance: 0.1 A
+#	VCE Maximum: 1 V
+#	VCE Minimum: 0 V
+#	VCE Step: 0.01 V
+#Data:
+VCE,IC

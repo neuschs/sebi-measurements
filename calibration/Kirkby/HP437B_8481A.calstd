@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<PowerSensorTableOfUncNumber xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <Identification>HP437B_HP8481A_2552A50702</Identification>
+  <IdNumber>8bb1496a-6f9c-45ea-8296-acd6b228d45b</IdNumber>
+  <Zr>
+    <Real>
+      <Value>50</Value>
+      <Dependencies />
+    </Real>
+    <Imag>
+      <Value>0</Value>
+      <Dependencies />
+    </Imag>
+  </Zr>
+  <Comments />
+  <Table>
+    <PowerSensorTableItem>
+      <Frequency>100000000</Frequency>
+      <ReflectionCoefficientRealValue>0.005</ReflectionCoefficientRealValue>
+      <ReflectionCoefficientRealUncertainty>0</ReflectionCoefficientRealUncertainty>
+      <ReflectionCoefficientImagValue>0</ReflectionCoefficientImagValue>
+      <ReflectionCoefficientImagUncertainty>0</ReflectionCoefficientImagUncertainty>
+      <CalibrationFactorValue>0.996</CalibrationFactorValue>
+      <CalibrationFactorUncertainty>0</CalibrationFactorUncertainty>
+    </PowerSensorTableItem>
+    <PowerSensorTableItem>
+      <Frequency>2000000000</Frequency>
+      <ReflectionCoefficientRealValue>0.007</ReflectionCoefficientRealValue>
+      <ReflectionCoefficientRealUncertainty>0</ReflectionCoefficientRealUncertainty>
+      <ReflectionCoefficientImagValue>0</ReflectionCoefficientImagValue>
+      <ReflectionCoefficientImagUncertainty>0</ReflectionCoefficientImagUncertainty>
+      <CalibrationFactorValue>0.988</CalibrationFactorValue>
+      <CalibrationFactorUncertainty>0</CalibrationFactorUncertainty>
+    </PowerSensorTableItem>
+    <PowerSensorTableItem>
+      <Frequency>3000000000</Frequency>
+      <ReflectionCoefficientRealValue>0.012</ReflectionCoefficientRealValue>
+      <ReflectionCoefficientRealUncertainty>0</ReflectionCoefficientRealUncertainty>
+      <ReflectionCoefficientImagValue>0</ReflectionCoefficientImagValue>
+      <ReflectionCoefficientImagUncertainty>0</ReflectionCoefficientImagUncertainty>
+      <CalibrationFactorValue>0.985</CalibrationFactorValue>
+      <CalibrationFactorUncertainty>0</CalibrationFactorUncertainty>
+    </PowerSensorTableItem>
+  </Table>
+  <Driver>HP_437B</Driver>
+  <Resource>GPIB0::30::INSTR</Resource>
+  <Channel>1</Channel>
+  <DefaultFrequency>50000000</DefaultFrequency>
+  <Uncertainties>
+    <MeasNoise>0</MeasNoise>
+    <AgingFreqCorrelated>0</AgingFreqCorrelated>
+    <AgingFreqUncorrelated>0</AgingFreqUncorrelated>
+    <DriftFreqCorrelated>0</DriftFreqCorrelated>
+    <DriftFreqUncorrelated>0</DriftFreqUncorrelated>
+    <Linearity>0</Linearity>
+    <Repeatability>0</Repeatability>
+    <Temperature>0</Temperature>
+    <NoiseFilterSetting>0</NoiseFilterSetting>
+    <ZeroOffset>0</ZeroOffset>
+    <ZeroDrift>0</ZeroDrift>
+    <PowerMeter>0</PowerMeter>
+  </Uncertainties>
+</PowerSensorTableOfUncNumber>
