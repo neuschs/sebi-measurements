@@ -14,7 +14,7 @@ log.addHandler(logging.NullHandler())
 
 
 class StaticCollectorCharacteristics(Procedure):
-    ib = FloatParameter('IB', units='A', default=10e-6, maximum=100e-6, minimum=-100e-6)
+    ib = FloatParameter('IB', units='A', default=10e-6, maximum=100e-3, minimum=-100e-3)
     ib_voltage_compliance = FloatParameter('IB Voltage Compliance', units='V', default=2, maximum=100, minimum=-100)
     vce_min = FloatParameter('VCE Minimum', units='V', default=0, maximum=100, minimum=-100)
     vce_max = FloatParameter('VCE Maximum', units='V', default=1, maximum=100, minimum=-100)
@@ -23,8 +23,6 @@ class StaticCollectorCharacteristics(Procedure):
                                             maximum=100e-3)
 
     assignments = ListParameter('Assignments', choices=["E=1,B=2,C=3"], default="E=1,B=2,C=3")
-
-    starttime = Metadata('Start time', fget=time)
 
     DATA_COLUMNS = ['VCE', 'IC']
 
